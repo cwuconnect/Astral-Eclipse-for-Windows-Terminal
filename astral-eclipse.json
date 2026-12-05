@@ -1,0 +1,23 @@
+{
+    "name": "Astral Eclipse",
+    "background": "#23262E",
+    "foreground": "#D5CED9",
+    "cursorColor": "#00E8C6",
+    "selectionBackground": "#384D5D",
+    "black": "#20232B",
+    "red": "#F1836D",
+    "green": "#96E072",
+    "yellow": "#F4B455",
+    "blue": "#7CB7FF",
+    "purple": "#D17AF2",
+    "cyan": "#65B7C9",
+    "white": "#D5CED9",
+    "brightBlack": "#969BA7",
+    "brightRed": "#FF786C",
+    "brightGreen": "#B2E994",
+    "brightYellow": "#FFE66D",
+    "brightBlue": "#A6CFFF",
+    "brightPurple": "#F47DA9",
+    "brightCyan": "#00E8C6",
+    "brightWhite": "#F1EDF5"
+}
