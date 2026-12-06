@@ -1,9 +1,9 @@
 {
-    "name": "Astral Obsidian",
+    "name": "Astral Eclipse",
     "background": "#141416",
-    "foreground": "#E2DEE7",
+    "foreground": "#E8DCC4",
     "cursorColor": "#00E8C6",
-    "selectionBackground": "#34343F",
+    "selectionBackground": "#393630",
     "black": "#29292E",
     "red": "#F1836D",
     "green": "#96E072",
@@ -11,7 +11,7 @@
     "blue": "#7CB7FF",
     "purple": "#D17AF2",
     "cyan": "#65B7C9",
-    "white": "#D5CED9",
+    "white": "#E8DCC4",
     "brightBlack": "#85858F",
     "brightRed": "#FF786C",
     "brightGreen": "#B2E994",
@@ -19,5 +19,5 @@
     "brightBlue": "#A6CFFF",
     "brightPurple": "#F47DA9",
     "brightCyan": "#00E8C6",
-    "brightWhite": "#F1EDF5"
+    "brightWhite": "#FFF3DF"
 }
